@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nature Explorer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e8f5e9;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    .logo-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+    }
+
+    nav.navbar {
+      background-color: #388e3c;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+      flex-wrap: wrap;
+    }
+
+    nav ul li {
+      margin: 5px 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      padding: 10px;
+      text-decoration: none;
+      display: block;
+    }
+
+    nav ul li a:hover {
+      background-color: #4caf50;
+      border-radius: 4px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .primary {
+      flex: 2;
+      background-color: #ffffff;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .sidebar {
+      flex: 1;
+      background-color: #c8e6c9;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      margin: 10px 0;
+    }
+
+    .sidebar ul li a {
+      color: #1b5e20;
+      text-decoration: none;
+    }
+
+    .sidebar ul li a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 991px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 767px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-title">
+      <img src="leaf ico.jpg" alt="Leaf Icon" class="logo">
+      <h1>Nature Explorer</h1>
+      <img src="leaf ico.jpg" alt="Leaf Icon" class="logo">
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Forests</a></li>
+      <li><a href="#">Wildlife</a></li>
+      <li><a href="#">Conservation</a></li>
+      <li><a href="#">Get Involved</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="primary">
+      <h2>Welcome to Nature</h2>
+      <p>Nature Explorer is your gateway to the planet's most beautiful and remote environments. From lush rainforests to vast deserts, discover the rich biodiversity and learn how each ecosystem plays a vital role in sustaining life on Earth. Join us on a journey to protect and appreciate the wonders of the natural world.</p>
+    </section>
+
+    <aside class="sidebar">
+      <h3>Explore More</h3>
+      <ul>
+        <li><a href="#">National Parks</a></li>
+        <li><a href="#">Endangered Species</a></li>
+        <li><a href="#">Eco-Friendly Tips</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Nature Explorer. Discover. Learn. Protect.</p>
+  </footer>
+
+</body>
+</html>

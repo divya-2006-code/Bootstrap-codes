@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  
+  <style>
+    .action-icons a { 
+      margin-right: 20px;
+    }
+  </style>
+</head>
+<body style="background-color: Lavender;">
+<nav class="navbar navbar-default">
+  <div class="container-fluid bg-info">
+    <a class="navbar-brand" href="#">Admin Dashboard</a>
+    <ul class="nav navbar-nav navbar-right">
+      <li><a href="#"><span class="glyphicon glyphicon-bell"></span></a></li>
+      <li><a href="#"><span class="glyphicon glyphicon-user"></span></a></li>
+      <li><a href="#"><span class="glyphicon glyphicon-log-out"></span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <h3 class="text-center">User Management</h3>
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Phone no</th>
+        <th>Email</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="success">
+        <td>Riya.K</td>
+        <td>24</td>
+        <td>9876543210</td>
+        <td>riyakannan27@gmail.com</td>
+        <td class="action-icons">
+          <a href="#" data-toggle="modal" data-target="#mod1"><span class="glyphicon glyphicon-eye-open"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-edit"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-trash"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-envelope"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-download-alt"></span></a>
+        </td>
+      </tr>
+
+      <tr class="danger">
+        <td>Aadhira.M</td>
+        <td>27</td>
+        <td>9872345680</td>
+        <td>aadhi75@gmail.com</td>
+        <td class="action-icons">
+          <a href="#" data-toggle="modal" data-target="#mod2"><span class="glyphicon glyphicon-eye-open"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-edit"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-trash"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-envelope"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-download-alt"></span></a>
+        </td>
+      </tr>
+
+      <tr class="info">
+        <td>Vihana.G</td>
+        <td>26</td>
+        <td>9936256571</td>
+        <td>vihana22@gmail.com</td>
+        <td class="action-icons">
+          <a href="#" data-toggle="modal" data-target="#mod3"><span class="glyphicon glyphicon-eye-open"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-edit"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-trash"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-envelope"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-download-alt"></span></a>
+        </td>
+      </tr>
+
+      <tr class="warning">
+        <td>Charvi.N</td>
+        <td>32</td>
+        <td>9322527870</td>
+        <td>charvinaveen67@gmail.com</td>
+        <td class="action-icons">
+          <a href="#" data-toggle="modal" data-target="#mod4"><span class="glyphicon glyphicon-eye-open"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-edit"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-trash"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-envelope"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-download-alt"></span></a>
+        </td>
+      </tr>
+
+      <tr class="success">
+        <td>Meera.B</td>
+        <td>28</td>
+        <td>9876543210</td>
+        <td>meerabala34@gmail.com</td>
+        <td class="action-icons">
+          <a href="#" data-toggle="modal" data-target="#mod5"><span class="glyphicon glyphicon-eye-open"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-edit"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-trash"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-envelope"></span></a>
+          <a href="#"><span class="glyphicon glyphicon-download-alt"></span></a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Modals -->
+<div class="modal fade" id="mod1" role="dialog">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h4>User Details</h4></div>
+    <div class="modal-body">
+      <p><strong>Name:</strong> Riya.K</p>
+      <p><strong>Age:</strong> 24</p>
+      <p><strong>Phone:</strong> 9876543210</p>
+      <p><strong>Mail:</strong> riyakannan27@gmail.com</p>
+      <p><strong>Login:</strong> Riya <span class="glyphicon glyphicon-log-in"></span></p>
+    </div>
+    <div class="modal-footer"><button class="btn btn-danger" data-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="mod2" role="dialog">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h4>User Details</h4></div>
+    <div class="modal-body">
+      <p><strong>Name:</strong> Aadhira.M</p>
+      <p><strong>Age:</strong> 27</p>
+      <p><strong>Phone:</strong> 9872345680</p>
+      <p><strong>Mail:</strong> aadhi75@gmail.com</p>
+      <p><strong>Login:</strong> Aadhira <span class="glyphicon glyphicon-log-in"></span></p>
+    </div>
+    <div class="modal-footer"><button class="btn btn-danger" data-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="mod3" role="dialog">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h4>User Details</h4></div>
+    <div class="modal-body">
+      <p><strong>Name:</strong> Vihana.G</p>
+      <p><strong>Age:</strong> 26</p>
+      <p><strong>Phone:</strong> 9936256571</p>
+      <p><strong>Mail:</strong> vihana22@gmail.com</p>
+      <p><strong>Login:</strong> Vihana <span class="glyphicon glyphicon-log-in"></span></p>
+    </div>
+    <div class="modal-footer"><button class="btn btn-danger" data-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="mod4" role="dialog">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h4>User Details</h4></div>
+    <div class="modal-body">
+      <p><strong>Name:</strong> Charvi.N</p>
+      <p><strong>Age:</strong> 32</p>
+      <p><strong>Phone:</strong> 9322527870</p>
+      <p><strong>Mail:</strong> charvinaveen67@gmail.com</p>
+      <p><strong>Login:</strong> Charvi <span class="glyphicon glyphicon-log-in"></span></p>
+    </div>
+    <div class="modal-footer"><button class="btn btn-danger" data-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="mod5" role="dialog">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h4>User Details</h4></div>
+    <div class="modal-body">
+      <p><strong>Name:</strong> Meera.B</p>
+      <p><strong>Age:</strong> 28</p>
+      <p><strong>Phone:</strong> 9876543210</p>
+      <p><strong>Mail:</strong> meerabala34@gmail.com</p>
+      <p><strong>Login:</strong> Meera <span class="glyphicon glyphicon-log-in"></span></p>
+    </div>
+    <div class="modal-footer"><button class="btn btn-danger" data-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+</body>
+</html>
+	
+						
+						

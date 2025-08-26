@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elegance & Edge</title>
+  <style>
+    :root {
+      --primary-color: #2c3e50;
+      --secondary-color: #2980b9;
+      --bg-color: #f4f4f4;
+      --text-color: #333;
+
+      --font-family: 'Segoe UI', sans-serif;
+      --font-size: 16px;
+
+      --padding: 1rem;
+      --margin: 1rem;
+    }
+
+    /* When checkbox is checked, apply summer theme using CSS only */
+    #theme-toggle:checked ~ .page {
+      --primary-color: #ff8c00;
+      --secondary-color: #ffd700;
+      --bg-color: #fff8e1;
+      --text-color: #4e3000;
+    }
+
+    body {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+    }
+
+    header {
+      background-color: var(--primary-color);
+      color: white;
+      padding: var(--padding);
+      text-align: center;
+    }
+
+    nav {
+      background-color: var(--secondary-color);
+      padding: var(--padding);
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 var(--margin);
+      font-weight: bold;
+    }
+
+    .content {
+      padding: var(--padding);
+      text-align: center;
+    }
+
+    .content h2 {
+      color: var(--primary-color);
+    }
+
+    .content p {
+      margin: var(--margin) 0;
+    }
+
+    .content button {
+      padding: 0.5rem 1rem;
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: var(--primary-color);
+      color: white;
+      text-align: center;
+      padding: var(--padding);
+      margin-top: var(--margin);
+    }
+
+    .theme-switch {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: var(--secondary-color);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #theme-toggle {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <input type="checkbox" id="theme-toggle" hidden>
+  <label for="theme-toggle" class="theme-switch">☀️ Summer Mode</label>
+
+  <!-- Page Content -->
+  <div class="page">
+    <header>
+      <h1>Elegance & Edge</h1>
+      <p>Be bold. Be elegant.</p>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="content">
+      <h2>Discover the New Vibe</h2>
+      <p>Style that speaks for itself. Browse our latest styles and trends.</p>
+      <button>Shop Now</button>
+    </div>
+
+    <footer>
+      &copy; 2025 Elegance & Edge. All rights reserved.
+    </footer>
+  </div>
+
+</body>
+</html>
